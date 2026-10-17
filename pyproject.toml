@@ -23,6 +23,7 @@ dev = [
 ]
 
 [tool.uv]
+python-preference = "only-managed"
 default-groups = "all"
 
 [tool.uv.build-backend]
